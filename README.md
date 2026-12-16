@@ -50,10 +50,10 @@ $ cat profile.json
 ```console
 $ gh stats --user iconboy --live
 ┌─ contributions ────────────────────────────────────┐
-│ last 12 months      1,558 contributions            │
-│ current streak      1 day  🔥                      │
+│ last 12 months      1,573 contributions            │
+│ current streak      2 days  🔥                     │
 │ longest streak      11 days                        │
-│ commits (1y)        1,371                          │
+│ commits (1y)        1,386                          │
 │ pull requests       158                            │
 │ code reviews        0                              │
 │ issues opened       0                              │
@@ -62,7 +62,7 @@ $ gh stats --user iconboy --live
 │ stars earned        1                              │
 │ followers           6                              │
 └────────────────────────────────────────────────────┘
-# last sync 2026-12-15 01:22 UTC · rebuilt daily by GitHub Actions
+# last sync 2026-12-16 02:11 UTC · rebuilt daily by GitHub Actions
 ```
 <!--END_SECTION:terminal-->
 
@@ -135,10 +135,10 @@ $ gh stats --user iconboy --live
 
 <!--START_SECTION:languages-->
 ```text
-JavaScript    ███████████░░░░░░░░░░░░░░░░░░░   35.0%
+JavaScript    ██████████░░░░░░░░░░░░░░░░░░░░   34.9%
 HTML          ███████░░░░░░░░░░░░░░░░░░░░░░░   21.8%
 PHP           ██████░░░░░░░░░░░░░░░░░░░░░░░░   21.4%
-CSS           ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.1%
+CSS           ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.2%
 SCSS          ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.4%
 Blade         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.6%
 TypeScript    █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
@@ -175,12 +175,12 @@ other         ░░░░░░░░░░░░░░░░░░░░░░
 
 <!--START_SECTION:activity-->
 ```text
-▸ 🔒 private project #1      PHP           pushed 4h ago
-▸ 🔒 private project #2      PHP           pushed 6h ago
-▸ 🔒 private project #3      JavaScript    pushed 3d ago
-▸ 🔒 private project #4      HTML          pushed 3d ago
-▸ 🔒 private project #5      PHP           pushed 4d ago
-▸ 🔒 private project #6      HTML          pushed 6d ago
+▸ 🔒 private project #1      PHP           pushed 11h ago
+▸ 🔒 private project #2      PHP           pushed 11h ago
+▸ 🔒 private project #3      HTML          pushed 13h ago
+▸ 🔒 private project #4      PHP           pushed 23h ago
+▸ 🔒 private project #5      PHP           pushed 1d ago
+▸ 🔒 private project #6      PHP           pushed 1d ago
 ```
 <!--END_SECTION:activity-->
 
