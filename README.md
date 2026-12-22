@@ -50,10 +50,10 @@ $ cat profile.json
 ```console
 $ gh stats --user iconboy --live
 ┌─ contributions ────────────────────────────────────┐
-│ last 12 months      1,590 contributions            │
-│ current streak      0 days                         │
+│ last 12 months      1,592 contributions            │
+│ current streak      1 day  🔥                      │
 │ longest streak      11 days                        │
-│ commits (1y)        1,398                          │
+│ commits (1y)        1,400                          │
 │ pull requests       164                            │
 │ code reviews        0                              │
 │ issues opened       0                              │
@@ -62,7 +62,7 @@ $ gh stats --user iconboy --live
 │ stars earned        1                              │
 │ followers           6                              │
 └────────────────────────────────────────────────────┘
-# last sync 2026-12-21 14:55 UTC · rebuilt daily by GitHub Actions
+# last sync 2026-12-22 13:51 UTC · rebuilt daily by GitHub Actions
 ```
 <!--END_SECTION:terminal-->
 
@@ -138,7 +138,7 @@ $ gh stats --user iconboy --live
 JavaScript    ██████████░░░░░░░░░░░░░░░░░░░░   34.9%
 HTML          ███████░░░░░░░░░░░░░░░░░░░░░░░   21.8%
 PHP           ██████░░░░░░░░░░░░░░░░░░░░░░░░   21.4%
-CSS           ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.2%
+CSS           ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.1%
 SCSS          ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.4%
 Blade         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.6%
 TypeScript    █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
@@ -175,12 +175,12 @@ other         ░░░░░░░░░░░░░░░░░░░░░░
 
 <!--START_SECTION:activity-->
 ```text
-▸ 🔒 private project #1      PHP           pushed 9m ago
-▸ 🔒 private project #2      HTML          pushed 2d ago
-▸ 🔒 private project #3      HTML          pushed 2d ago
-▸ 🔒 private project #4      PHP           pushed 3d ago
-▸ 🔒 private project #5      JavaScript    pushed 4d ago
-▸ 🔒 private project #6      HTML          pushed 4d ago
+▸ 🔒 private project #1      Dart          pushed 10h ago
+▸ 🔒 private project #2      PHP           pushed 10h ago
+▸ 🔒 private project #3      PHP           pushed 14h ago
+▸ 🔒 private project #4      HTML          pushed 3d ago
+▸ 🔒 private project #5      HTML          pushed 3d ago
+▸ 🔒 private project #6      JavaScript    pushed 4d ago
 ```
 <!--END_SECTION:activity-->
 
