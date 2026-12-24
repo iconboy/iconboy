@@ -50,10 +50,10 @@ $ cat profile.json
 ```console
 $ gh stats --user iconboy --live
 ┌─ contributions ────────────────────────────────────┐
-│ last 12 months      1,592 contributions            │
-│ current streak      0 days                         │
+│ last 12 months      1,601 contributions            │
+│ current streak      2 days  🔥                     │
 │ longest streak      11 days                        │
-│ commits (1y)        1,400                          │
+│ commits (1y)        1,409                          │
 │ pull requests       164                            │
 │ code reviews        0                              │
 │ issues opened       0                              │
@@ -62,7 +62,7 @@ $ gh stats --user iconboy --live
 │ stars earned        1                              │
 │ followers           6                              │
 └────────────────────────────────────────────────────┘
-# last sync 2026-12-23 13:34 UTC · rebuilt daily by GitHub Actions
+# last sync 2026-12-24 13:40 UTC · rebuilt daily by GitHub Actions
 ```
 <!--END_SECTION:terminal-->
 
@@ -175,12 +175,12 @@ other         ░░░░░░░░░░░░░░░░░░░░░░
 
 <!--START_SECTION:activity-->
 ```text
-▸ 🔒 private project #1      Dart          pushed 10h ago
-▸ 🔒 private project #2      PHP           pushed 10h ago
-▸ 🔒 private project #3      PHP           pushed 13h ago
-▸ 🔒 private project #4      HTML          pushed 4d ago
-▸ 🔒 private project #5      HTML          pushed 4d ago
-▸ 🔒 private project #6      JavaScript    pushed 5d ago
+▸ 🔒 private project #1      Dart          pushed 4m ago
+▸ 🔒 private project #2      PHP           pushed 8m ago
+▸ 🔒 private project #3      PHP           pushed 1h ago
+▸ 🔒 private project #4      HTML          pushed 4h ago
+▸ 🔒 private project #5      HTML          pushed 5d ago
+▸ 🔒 private project #6      HTML          pushed 5d ago
 ```
 <!--END_SECTION:activity-->
 
