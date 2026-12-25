@@ -62,7 +62,7 @@ $ gh stats --user iconboy --live
 │ stars earned        1                              │
 │ followers           6                              │
 └────────────────────────────────────────────────────┘
-# last sync 2026-12-24 13:40 UTC · rebuilt daily by GitHub Actions
+# last sync 2026-12-25 13:32 UTC · rebuilt daily by GitHub Actions
 ```
 <!--END_SECTION:terminal-->
 
@@ -142,7 +142,7 @@ CSS           ████░░░░░░░░░░░░░░░░░░
 SCSS          ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.4%
 Blade         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.6%
 TypeScript    █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
-Dart          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.3%
+Dart          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.4%
 other         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.9%
 ```
 <!--END_SECTION:languages-->
@@ -175,12 +175,12 @@ other         ░░░░░░░░░░░░░░░░░░░░░░
 
 <!--START_SECTION:activity-->
 ```text
-▸ 🔒 private project #1      Dart          pushed 4m ago
-▸ 🔒 private project #2      PHP           pushed 8m ago
-▸ 🔒 private project #3      PHP           pushed 1h ago
-▸ 🔒 private project #4      HTML          pushed 4h ago
-▸ 🔒 private project #5      HTML          pushed 5d ago
-▸ 🔒 private project #6      HTML          pushed 5d ago
+▸ 🔒 private project #1      Dart          pushed 13h ago
+▸ 🔒 private project #2      PHP           pushed 15h ago
+▸ 🔒 private project #3      PHP           pushed 22h ago
+▸ 🔒 private project #4      HTML          pushed 1d ago
+▸ 🔒 private project #5      HTML          pushed 6d ago
+▸ 🔒 private project #6      HTML          pushed 6d ago
 ```
 <!--END_SECTION:activity-->
 
