@@ -51,7 +51,7 @@ $ cat profile.json
 $ gh stats --user iconboy --live
 ┌─ contributions ────────────────────────────────────┐
 │ last 12 months      1,607 contributions            │
-│ current streak      1 day  🔥                      │
+│ current streak      0 days                         │
 │ longest streak      11 days                        │
 │ commits (1y)        1,415                          │
 │ pull requests       164                            │
@@ -62,7 +62,7 @@ $ gh stats --user iconboy --live
 │ stars earned        1                              │
 │ followers           6                              │
 └────────────────────────────────────────────────────┘
-# last sync 2026-12-27 13:00 UTC · rebuilt daily by GitHub Actions
+# last sync 2026-12-28 16:19 UTC · rebuilt daily by GitHub Actions
 ```
 <!--END_SECTION:terminal-->
 
@@ -175,12 +175,12 @@ other         ░░░░░░░░░░░░░░░░░░░░░░
 
 <!--START_SECTION:activity-->
 ```text
-▸ 🔒 private project #1      HTML          pushed 16h ago
-▸ 🔒 private project #2      HTML          pushed 23h ago
-▸ 🔒 private project #3      Dart          pushed 2d ago
-▸ 🔒 private project #4      PHP           pushed 2d ago
-▸ 🔒 private project #5      PHP           pushed 2d ago
-▸ 🔒 private project #6      HTML          pushed 8d ago
+▸ 🔒 private project #1      PHP           pushed 19h ago
+▸ 🔒 private project #2      HTML          pushed 1d ago
+▸ 🔒 private project #3      HTML          pushed 2d ago
+▸ 🔒 private project #4      Dart          pushed 3d ago
+▸ 🔒 private project #5      PHP           pushed 3d ago
+▸ 🔒 private project #6      HTML          pushed 9d ago
 ```
 <!--END_SECTION:activity-->
 
